@@ -1,5 +1,6 @@
 ## Get Eclipse going
 * Install gcc-arm-none-eabi: `sudo apt-get install gcc-arm-none-eabi`, or download from https://launchpad.net/gcc-arm-embedded/4.7
+* Some distributions (notably Ubuntu 14.04) additionally need to install the libstdc++-arm-none-eabi package. For Ubuntu 14.04 it's available from http://de.archive.ubuntu.com/ubuntu/pool/universe/libs/libstdc++-arm-none-eabi/libstdc++-arm-none-eabi-newlib_4.9.3+svn227297-1+8_all.deb (Thanks to @sanamon)
 * Install OpenOCD: `sudo apt-get install openocd`
 * Download the latest Eclipse for C/C++ dev from https://eclipse.org/downloads/packages/
 * Once installed go to the Help -> Eclipse Marketplace and search for Gnu Arm
