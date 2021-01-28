@@ -3,12 +3,11 @@
 * Some distributions (notably Ubuntu 14.04) additionally need to install the libstdc++-arm-none-eabi package. For Ubuntu 14.04 it's available from http://de.archive.ubuntu.com/ubuntu/pool/universe/libs/libstdc++-arm-none-eabi/libstdc++-arm-none-eabi-newlib_4.9.3+svn227297-1+8_all.deb (Thanks to @sanamon)
 * Install OpenOCD: `sudo apt-get install openocd`
 * Download the latest Eclipse for C/C++ dev from https://eclipse.org/downloads/packages/
-* Once installed go to the Help -> Eclipse Marketplace and search for Gnu Arm
-* Install the Gnu Arm package, accepting the unsigned contents
+* Once installed go to the Help -> Eclipse Marketplace and search for Eclipse Embedded
+* Install the Eclipse Embedded C/C++ package, accepting the license if you find it agreeable
 * Restart eclipse
-* Again from the marketplace, install Egit
 * Go to the github URL: https://github.com/MichaelRColton/PSDR and fork the project
-* File -> import -> Git  and add the git URL for your forked repo (May be more to do here, will check in a few hours)
+* File -> import -> Git  and add the git URL for your forked repo I had set my box up with git over SSH and using that URL just worked
 * Now you can hit "Build All" 
 
 You should end up with PSDR/Source/Debug/PSDR.hex  which is the firmware to load
