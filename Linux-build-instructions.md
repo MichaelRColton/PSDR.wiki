@@ -8,7 +8,9 @@
 * Restart eclipse
 * Go to the github URL: https://github.com/MichaelRColton/PSDR and fork the project
 * File -> import -> Git  and add the git URL for your forked repo I had set my box up with git over SSH and using that URL just worked
-* Now you can hit "Build All" 
+* Once it's imported, right click on the PSDR root in the Project Explorer, then Properties, expand out "C/C++ Build" and select "Tool Chain Editor".  Update the "Current toolchain" to "Cross GCC" I had to untick and retick "Display compatible toolchains only"  And leave the "Current builder" option as CDT Internal Builder. Click "Apply"
+* Still in the Properties, go to the "Settings" section of the "C/C++ Build" section, and add in "Prefix": "arm-none-eabi-" and for "Path" select "/usr/bin". Click "Apply and Close"
+* Now you can click the Hammer icon or "Project -> Build All" to build the project (2021-01-29 I'm getting build errors will add here when I've figured it out [pwarren])
 
 You should end up with PSDR/Source/Debug/PSDR.hex  which is the firmware to load
 
