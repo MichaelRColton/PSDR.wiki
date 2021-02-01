@@ -1,4 +1,7 @@
-Welcome to the PSDR wiki!  
-The original [KickStarter_PSDR_Campaign](https://github.com/MichaelRColton/PSDR/wiki/KickStarter_PSDR_Campaign)  
-[Operating_Instructions](https://github.com/MichaelRColton/PSDR/wiki/Operating_Instructions)  
-Where's the [Off_Switch](https://github.com/MichaelRColton/PSDR/wiki/Off_Switch)
+# Welcome to the PSDR wiki!  
+---
+Here, you'll find specific instructions for building and operating the PortableSDR, along with some helpful tips for operating in the great outdoors.
+
+
+## Overview Video (Youtube)
+[![PortableSDR Overview](http://img.youtube.com/vi/Yb5tmzy5dFs/0.jpg)](http://www.youtube.com/watch?v=Yb5tmzy5dFs "PortableSDR Overview")
